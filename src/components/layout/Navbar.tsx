@@ -14,10 +14,6 @@ const Navbar: React.FC<NavbarProps> = ({ title }) => {
         <header className="flex items-center justify-between h-16 px-6 bg-card border-b border-border shadow-nav">
             <div className="flex items-center gap-4">
                 <div className="flex items-center gap-2">
-                    {/*<h1 className="text-xl font-medium text-foreground">{title}</h1>*/}
-                    {/*<button className="flex items-center text-muted-foreground hover:text-foreground transition-colors">*/}
-                    {/*    <ChevronDown size={16} />*/}
-                    {/*</button>*/}
                 </div>
             </div>
             <div>
