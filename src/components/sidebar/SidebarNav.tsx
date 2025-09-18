@@ -35,11 +35,11 @@ const SidebarNav: React.FC = () => {
     const { open } = useSidebar();
 
     return (
-        <nav className="flex flex-col flex-1 gap-2 py-4">
+        <nav className="flex flex-col flex-1 gap-1 py-4">
             {/* Menu label - only show when sidebar is open */}
-            <div className="mb-2 px-4 h-6 flex items-center">
+            <div className="mb-2 px-4 h-2 flex items-center">
                 {open && (
-                    <span className="text-xs font-semibold uppercase text-sidebar-foreground tracking-wider">
+                    <span className="text-xs font-semibold  text-sidebar-foreground tracking-wider">
             Menu
           </span>
                 )}
